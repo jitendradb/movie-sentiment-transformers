@@ -4,3 +4,4 @@ torch>=2.6.0
 transformers==4.57.6
 accelerate
 ipykernel
+matplotlib>=3.9.0

@@ -9,3 +9,9 @@ __pycache__/
 *.safetensors
 data/
 EOF
+data/
+*.tar.gz
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
